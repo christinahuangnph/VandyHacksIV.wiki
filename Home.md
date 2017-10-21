@@ -1,2 +1,2 @@
-**# Welcome to the VandyHacksIV wiki!**
+** Welcome to the VandyHacksIV wiki!**
 
